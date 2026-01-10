@@ -1,0 +1,5 @@
+This is a scheduling train system.
+It performs the following functionality:
+* Schedules trains
+* Offers Dynamic updates
+* Data management with the use of ArrayList Collection
